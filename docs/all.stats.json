@@ -4,10 +4,10 @@
   "message": "5.1M",
   "color": "blue",
   "cacheSeconds": 86400,
-  "pull_count": 5111527,
+  "pull_count": 5130387,
   "group": "all",
   "selected_image_count": 48,
   "total_image_count": 48,
-  "generated_at": "2026-11-30T13:41:38.630Z",
+  "generated_at": "2026-12-01T21:04:50.732Z",
   "source": "https://hub.docker.com/v2/repositories/eclipsebasyx?page_size=100"
 }
