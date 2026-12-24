@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "label": "docker pulls",
-  "message": "680k",
+  "message": "682k",
   "color": "teal",
   "cacheSeconds": 86400,
-  "pull_count": 679704,
+  "pull_count": 681911,
   "group": "go",
   "selected_image_count": 14,
   "total_image_count": 49,
-  "generated_at": "2026-12-23T10:00:53.323Z",
+  "generated_at": "2026-12-24T10:24:32.547Z",
   "source": "https://hub.docker.com/v2/repositories/eclipsebasyx?page_size=100"
 }
